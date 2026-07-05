@@ -1,0 +1,2 @@
+# Feature modules (auth/, conversations/, contacts/, campaigns/) — each with
+# its own components, api calls, and hooks.

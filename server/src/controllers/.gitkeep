@@ -1,0 +1,2 @@
+# HTTP controllers — thin: validate input (via middleware), call a service,
+# shape the response with ApiResponse. No DB access or business rules here.

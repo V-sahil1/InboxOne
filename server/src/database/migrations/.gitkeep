@@ -1,0 +1,2 @@
+# Sequelize migrations live here.
+# Generate one with:  npm run make:migration -- create-<table-name>

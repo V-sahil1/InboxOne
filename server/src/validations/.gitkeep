@@ -1,0 +1,2 @@
+# Joi schemas per resource (e.g. auth.validation.js). Used with the
+# `validate()` middleware: validate({ body: schema }).

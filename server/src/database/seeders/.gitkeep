@@ -1,0 +1,5 @@
+# Sequelize seeders live here.
+# Generate one with:  npm run make:seeder -- demo-<name>
+#
+# Example (create manually or via the generator):
+#   20260101000000-demo-admin.js  → inserts a default admin user

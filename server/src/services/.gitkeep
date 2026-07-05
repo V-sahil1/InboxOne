@@ -1,0 +1,3 @@
+# Business logic layer — services own DB access (via models), external calls
+# (WhatsApp provider), and job enqueueing. Controllers call services; services
+# never touch req/res.
